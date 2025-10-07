@@ -1,0 +1,111 @@
+
+
+.underline{
+    text-decoration:underline;
+}
+
+.underlineheader{
+    text-align: center;
+    text-decoration: underline;
+    background-color: #832b25;
+    color: rgb(255, 255, 255);
+}
+
+#equipment {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.background{
+    background-color: rgb(86, 84, 84);
+}
+
+.white{
+    color: white;
+}
+
+.equipmentBlock {
+    background-color: #832b25;
+    color: rgb(206, 203, 203);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    display: flex; 
+    align-items: flex-start; 
+    text-align: left;
+}
+
+.equipmentText {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 750px){
+    .equipmentBlock{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .equipmentText{
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+nav{
+    background-color: #acacac;
+    padding: 10px 10;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li{
+    margin: 0 55px;
+    font-size: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    padding: 8px 12px;
+    transition: color 0.3s ease-in-out;
+}
+
+nav ul li a:hover{
+    color: #832b25;
+}
+
+@media (max-width: 550px){
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul li{
+        margin: 10px 0;
+    }
+}
+
+header.centered{
+    height: 50%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: underline;
+    background-color: #832b25;
+    color: rgb(255, 255, 255);
+}
+
+.high-link{
+    color: white;
+}

@@ -1,0 +1,145 @@
+header.centered{
+    height: 50%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: underline;
+    background-color: rgb(56, 142, 170);
+    color: rgb(255, 255, 255);
+}
+
+.centered{
+    text-align: center;
+}
+
+.default{
+    text-align: start;
+}
+
+.underlineheader{
+    text-decoration: underline;
+    color: rgb(255, 255, 255);
+}
+
+h3 {
+    text-align: center;
+    text-decoration: underline;
+    background-color: rgb(56, 105, 170);
+    color: rgb(255, 255, 255);
+}
+
+h2{
+    background-color: rgb(56, 105, 170);
+    text-decoration: underline;
+    color: rgb(255, 255, 255);
+}
+
+.subhead{
+    text-decoration: underline;
+    background-color: #dddbdb;
+    color: #000000;
+}
+
+.underline{
+    text-decoration: underline;
+}
+
+nav{
+    background-color: #3b3a3a;
+    padding: 10px 10;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li{
+    margin: 0 55px;
+    font-size: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    padding: 8px 12px;
+    transition: color 0.3s ease-in-out;
+}
+
+nav ul li a:hover{
+    color: rgb(56, 105, 170);
+}
+
+.direct {
+    background-color: #3b3a3a;
+    padding: 10px 10;
+}
+
+.direct li {
+    list-style:decimal;
+    text-decoration: none;
+    color: rgb(48, 122, 192);
+    padding: 8px 12px;
+    transition: color 0.3s ease-in-out;
+}
+
+.direct li a{
+    color: rgb(48, 122, 192);
+}
+
+.direct li:hover {
+    background-color: #fffefe;
+    cursor: pointer;
+}
+
+.direct li a:hover {
+    color: black;
+}
+
+.climbing-type{
+    width: 100%;
+    align-items: flex-start;
+    justify-content: flex-start;
+    background: white;
+    border-radius: 5px;
+    margin-right: 0px;
+}
+
+.climbing-type img{
+    max-width: 50%;
+    max-height: 300px;
+    border-radius: 10px;
+    margin-right: 10px;
+    align-items: baseline;
+}
+
+@media (max-width: 550px){
+    .climbing-type{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .climbing-type img{
+        max-width: 200px;
+        margin-bottom: 10px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul li{
+        margin: 10px 0;
+    }
+}
+
+.background{
+    background-color: #dddbdb;
+}
+
